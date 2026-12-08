@@ -1,19 +1,20 @@
 ---
-title: "Atteintes à la probité en Guadeloupe : une hausse préoccupante des infractions"
-description: "Les atteintes à la probité s'imposent en 2024 comme un défi majeur en Guadeloupe, avec près du double d'infractions détectées. Étude et enjeux."
+title: "Atteintes à la probité en hausse : presque le double d'infractions constatées"
+description: "Les atteintes à la probité s'imposent en 2024 comme une réalité préoccupante, avec près du double d'infractions détectées par rapport à l'année précédente."
 pubDate: "2025-07-04"
 category: "analyses"
 lang: "en"
 heroImage: "/images/atteintes-probite-hausse-guadeloupe.jpg"
 tags:
   - "Guadeloupe"
-  - "Actualité"
-  - "Institutions"
-  - "Éthique"
+  - "corruption"
+  - "actualité"
+  - "institutions"
+  - "société"
 draft: false
 ---
 
-Les atteintes à la probité s'imposent en 2024 comme une réalité préoccupante, avec près du double d'infractions détectées comparé à l'année précédente. Cette évolution alarmante soulève des problématiques majeures concernant la transparence, l’intégrité et la responsabilité au sein des institutions publiques et privées. L’Agence Française Anticorruption (AFA) a dévoilé un rapport pointant une hausse de 84% des signalements en un an, témoignant d'une prise de conscience accrue mais aussi d'une recrudescence des pratiques illicites telles que la corruption, le trafic d’influence, les détournements de fonds ou encore le favoritisme. La Guadeloupe, comme plusieurs autres régions françaises, se trouve particulièrement concernée, avec des chiffres qui interpellent quant à la gouvernance et aux mécanismes de prévention mis en place.
+Les atteintes à la probité s'imposent en 2024 comme une réalité préoccupante, avec près du double d'infractions détectées comparé à l'année précédente. Cette évolution alarmante soulève des problématiques majeures concernant la transparence, l’intégrité et la responsabilité au sein des institutions publiques et privées. L’Agence Française Anticorruption (AFA) a dévoilé un rapport pointant une hausse de 84% des signalements en un an, témoignant d'une prise de conscience accrue mais aussi d'une recrudescence des pratiques illicites telles que la corruption, le trafic d’influence, les détournements de fonds ou encore le favoritisme. La Guadeloupe, comme plusieurs autres régions, se trouve particulièrement concernée, avec des chiffres qui interpellent quant à la gouvernance et aux mécanismes de prévention mis en place.
 
 Ce contexte se révèle d’autant plus critique que l’indice de perception de la corruption dégringole en France, passant de la 20e à la 25e position mondiale, même si le pays reste au-dessus de la moyenne des nations d’Europe de l’Ouest. Le secteur public, surtout au niveau local, reste le principal foyer de ces infractions, défiant les principes d’éthique et de reddition de comptes indispensables à la confiance citoyenne.
 
@@ -103,7 +104,7 @@ Illustration concrète
 
 Baisse de confiance citoyenne
 Diminution des investissements
-Retards dans le projet publics
+Retards dans les projets publics
 
 Augmentation des inégalités
 Réduction des ressources publiques
