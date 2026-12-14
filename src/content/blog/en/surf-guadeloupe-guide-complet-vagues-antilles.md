@@ -1,15 +1,16 @@
 ---
-title: "Surf en Guadeloupe : Le Guide Ultime pour Dompter les Vagues des Antilles"
-description: "Découvrez le surf en Guadeloupe ! Spots secrets, niveaux, écoles et meilleures périodes pour rider les vagues cristallines des Antilles. L'aventure vous attend."
+title: "Surf en Guadeloupe : Le Guide Ultime pour Dompter les Vagues"
+description: "Vivez une communion unique avec l'océan. Spots, niveaux, écoles et conseils d'initiés : révélez le surfeur qui sommeille en vous sous le soleil antillais."
 pubDate: "2026-06-05"
 category: "analyses"
 lang: "en"
 heroImage: "/images/surf-guadeloupe-guide-complet-vagues-antilles.webp"
 tags:
-  - "surf guadeloupe"
-  - "vagues antilles"
-  - "spots de surf"
-  - "voyage surf caraibes"
+  - "surf"
+  - "guadeloupe"
+  - "activites nautiques"
+  - "vagues"
+  - "antilles"
 draft: false
 ---
 
@@ -41,7 +42,7 @@ Les riders expérimentés se dirigeront vers des spots plus techniques comme La 
 
 ### L'avantage tropical
 
-Surfez en boardshort ou maillot de bain ! La température de l'eau oscille entre 26 et 28°C, rendant la combinaison inutile. Un véritable luxe comparé aux eaux européennes !
+Surfez en *boardshort* ou maillot de bain ! La température de l'eau oscille entre 26 et 28°C, rendant la combinaison inutile. Un véritable luxe comparé aux eaux européennes !
 
 ### Matériel indispensable :
 
