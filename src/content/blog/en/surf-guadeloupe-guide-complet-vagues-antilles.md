@@ -1,16 +1,16 @@
 ---
 title: "Surf en Guadeloupe : Le Guide Ultime pour Dompter les Vagues des Antilles"
-description: "Explorez les meilleurs spots de surf en Guadeloupe. Entre lagons turquoise et vagues de l'Atlantique, vivez une expérience inoubliable sous le soleil."
+description: "Vivez l'expérience ultime du surf en Guadeloupe. Spots paradisiaques, eau à 28°C et conseils d'initiés pour rider les plus belles vagues des Antilles."
 pubDate: "2026-06-05"
 category: "analyses"
 lang: "en"
 heroImage: "/images/surf-guadeloupe-guide-complet-vagues-antilles.webp"
 tags:
-  - "surf guadeloupe"
-  - "vagues antilles"
-  - "spots surf"
-  - "voyage guadeloupe"
-  - "activites nautiques"
+  - "Surf Guadeloupe"
+  - "Vagues Antilles"
+  - "Spots de surf"
+  - "Voyage Guadeloupe"
+  - "Activités nautiques"
 draft: false
 ---
 
@@ -46,13 +46,13 @@ Surfez en boardshort ou maillot de bain ! La température de l'eau oscille entre
 
 ### Matériel indispensable :
 
-- **Planche de surf :** Adaptée à votre niveau (*longboard* pour débuter, *shortboard* pour les confirmés)
+- **Planche de surf :** Adaptée à votre niveau (longboard pour débuter, shortboard pour les confirmés)
 
 - **Leash :** Obligatoire pour votre sécurité
 
 - **Wax :** Wax tropical pour une accroche optimale
 
-- **Protection solaire :** Crème solaire waterproof SPF 50+, lycra anti-UV ou *rashguard*
+- **Protection solaire :** Crème solaire waterproof SPF 50+, lycra anti-UV ou rashguard
 
 - **Casquette ou bob :** Pour les pauses sur la plage
 
@@ -118,9 +118,9 @@ Les meilleures conditions se trouvent généralement tôt le matin (6h-10h) et e
 
 ### Location matériel :
 
-- Planche + *leash* (journée) : 25-35€
+- Planche + leash (journée) : 25-35€
 
-- Planche + *leash* (semaine) : 120-150€
+- Planche + leash (semaine) : 120-150€
 
 - Combinaison shorty : 10€/jour
 
@@ -150,4 +150,4 @@ Période à éviter pour les débutants à cause de la saison cyclonique. Cepend
 
 Les meilleures sessions se déroulent généralement aux marées montantes, avec des vents faibles le matin et en fin d'après-midi. Consultez les prévisions sur Windguru ou Magic Seaweed avant votre session.
 
-Le surf en Guadeloupe vous attend ! Que vous souhaitiez apprendre sur les vagues douces de Clugny ou défier les tubes de La Pointe des Châteaux, l'île papillon vous réserve des sessions inoubliables dans un cadre paradisiaque. Alors, prêt à vivre l'aventure surf aux Antilles ?
+Le surf en Guadeloupe vous attend ! Que vous souhaitiez apprendre sur les vagues douces de Clugny ou défier les tubes de La Pointe des Châteaux, l'île papillon vous réserve des sessions inoubliables dans un cadre paradisiaque. Réservez votre escale sportive et venez vivre l'aventure surf aux Antilles !
