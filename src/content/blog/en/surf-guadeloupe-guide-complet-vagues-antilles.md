@@ -1,16 +1,16 @@
 ---
 title: "Surf en Guadeloupe : Le Guide Ultime pour Dompter les Vagues des Antilles"
-description: "Explorez les meilleurs spots de surf en Guadeloupe. Guide complet, niveaux, matériel et conseils d'experts pour rider les vagues des Antilles en toute liberté."
+description: "Explorez les meilleurs spots de surf en Guadeloupe. Entre lagons turquoise et vagues de l'Atlantique, vivez une expérience inoubliable sous le soleil."
 pubDate: "2026-06-05"
 category: "analyses"
 lang: "en"
 heroImage: "/images/surf-guadeloupe-guide-complet-vagues-antilles.webp"
 tags:
-  - "Surf Guadeloupe"
-  - "Vagues Antilles"
-  - "Spots de surf"
-  - "Voyage surf Caraïbes"
-  - "Glisse Basse-Terre Grande-Terre"
+  - "surf guadeloupe"
+  - "vagues antilles"
+  - "spots surf"
+  - "voyage guadeloupe"
+  - "activites nautiques"
 draft: false
 ---
 
@@ -46,7 +46,7 @@ Surfez en boardshort ou maillot de bain ! La température de l'eau oscille entre
 
 ### Matériel indispensable :
 
-- **Planche de surf :** Adaptée à votre niveau (longboard pour débuter, shortboard pour les confirmés)
+- **Planche de surf :** Adaptée à votre niveau (*longboard* pour débuter, *shortboard* pour les confirmés)
 
 - **Leash :** Obligatoire pour votre sécurité
 
@@ -118,9 +118,9 @@ Les meilleures conditions se trouvent généralement tôt le matin (6h-10h) et e
 
 ### Location matériel :
 
-- Planche + leash (journée) : 25-35€
+- Planche + *leash* (journée) : 25-35€
 
-- Planche + leash (semaine) : 120-150€
+- Planche + *leash* (semaine) : 120-150€
 
 - Combinaison shorty : 10€/jour
 
