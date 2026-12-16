@@ -1,97 +1,153 @@
 ---
-title: "Surf en Guadalupe: Guía completa para domar las olas de las Antillas"
-description: "Imagina deslizarte sobre una ola cristalina bajo el sol tropical. Descubre nuestra guía completa para surfear en las aguas mágicas de Guadalupe."
-pubDate: "2026-06-07"
+title: "Surf en Guadalupe: Tu guía completa para dominar las olas de las Antillas"
+description: "Imagina deslizarte sobre olas cristalinas bajo palmeras. Descubre nuestra guía para surfear en la mágica Guadalupe y vive una experiencia única."
+pubDate: "2026-06-05"
 category: "analyses"
 lang: "es"
 heroImage: "/images/surf-guadeloupe-guia-olas-antillas.webp"
 tags:
-  - "surf"
-  - "Guadalupe"
-  - "deportes acuáticos"
-  - "Antillas"
+  - "surf guadeloupe"
+  - "deportes antillas"
+  - "olas caribeñas"
   - "guía de surf"
+  - "turismo guadeloupe"
 draft: false
 ---
 
-Imagínate deslizándote sobre una ola cristalina, con el sol tropical acariciando tu piel y los cocoteros balanceándose suavemente al fondo... ¡Bienvenido al paraíso del surf en Guadalupe! El archipiélago mariposa ofrece condiciones excepcionales para la práctica del surf, con sus spots legendarios, sus olas constantes y un clima ideal durante todo el año. Ya seas un principiante o un surfista experimentado, Guadalupe te reserva sensaciones inolvidables en una de las aguas más hermosas del mundo.
+Imagínate deslizándote sobre olas cristalinas, con palmeras que se mecen al viento y el sol del Caribe acariciando tu piel. El surf en Guadalupe no es solo una actividad náutica; es una verdadera comunión con el océano Atlántico en uno de los escenarios tropicales más sublimes del mundo.
 
-## El surf en Guadalupe: Una experiencia imprescindible
+El archipiélago guadeloupense ofrece condiciones excepcionales para el surf durante todo el año, con puntos variados que cautivarán tanto a principiantes como a surfistas experimentados. Desde playas de arena negra volcánica hasta lagunas de color turquesa, cada sesión de surf se convierte en una aventura única en este paraíso antillano.
 
-Guadalupe, apodada la "Isla Mariposa", es un auténtico patio de juegos para los amantes del deslizamiento. Sus costas ofrecen una diversidad notable de spots, desde las olas suaves perfectas para el aprendizaje hasta los potentes tubos que desafían a los surfistas más expertos. La isla goza de una exposición privilegiada a las marejadas atlánticas, garantizando olas regulares prácticamente durante todo el año.
+## El Surf en Guadalupe: Una experiencia imprescindible
 
-Los spots emblemáticos como La Chapelle en Port-Louis, Le Helleux en Le Moule o incluso Basse-Mahault atraen a surfistas de todo el mundo. La temperatura del agua, que oscila entre los 26 y 29°C según la temporada, permite surfear con un traje de neopreno ligero o incluso en bañador, ¡un lujo que pocas destinos pueden ofrecer!
+Guadalupe goza de una posición geográfica privilegiada para la práctica del surf. Expuesta a las marejadas del Atlántico Norte, la isla recibe regularmente olas de gran calidad, particularmente en su costa norte. Los puntos de surf guadeloupenses se caracterizan por su diversidad: desde *beach breaks* perfectos para el aprendizaje hasta *reef breaks* más técnicos para los *riders* con experiencia.
 
-## ¿Qué nivel necesitas para surfear en Guadalupe?
+Lo que hace que el surf en Guadalupe sea tan especial es esa combinación mágica entre olas constantes, aguas cálidas de entre 26 y 28 °C durante todo el año y paisajes que quitan el aliento. Ya sea que busques tu primera ola o estés en busca de tubos perfectos, la "isla mariposa" sabrá cautivarte.
 
-**Principiantes:** ¡Excelentes noticias! Guadalupe acoge perfectamente a los novatos. Los spots de Bois Jolan en Sainte-Anne o de Raisins Clairs en Saint-François ofrecen olas suaves y progresivas, ideales para tus primeros pasos sobre la tabla. Los fondos de arena y el agua cálida crean un entorno reconfortante para aprender.
+## ¿Qué nivel es necesario para surfear en Guadalupe?
 
-**Intermedios:** Dirígete al spot del Souffleur en Port-Louis o al de Petit-Havre en Le Gosier. Estas olas, más consistentes, te permitirán perfeccionar tu técnica y adquirir velocidad con total seguridad.
+### Principiantes (nivel 1-2)
 
-**Experimentados:** Los surfistas con experiencia encontrarán su felicidad en los spots de renombre internacional como La Chapelle, la verdadera meca del surf guadeloupéen, o el mítico spot de Cluny en Sainte-Rose, donde las olas pueden alcanzar los 3 a 4 metros durante las grandes marejadas de invierno.
+¡Excelentes noticias para los novatos: Guadalupe es el terreno de juego ideal para iniciarse en el surf! Puntos como la playa de Clugny en Le Moule o la Anse Bertrand ofrecen olas suaves y progresivas, perfectas para aprender las bases con total seguridad. El agua cálida te permite permanecer mucho tiempo en el océano sin necesidad de traje de neopreno.
 
-## Equipo necesario para surfear en las Antillas
+### Intermedios (nivel 3-4)
 
-¡La belleza del surf en Guadalupe reside también en su sencillez! Aquí tienes lo que necesitas:
+Los surfistas intermedios encontrarán su lugar en puntos como Port-Louis o Le Helleux, donde las olas ofrecen más potencia y permiten trabajar las maniobras. Estos spots disponen de diferentes secciones adaptadas a tu progresión.
 
-**Protección solar:** Crema solar resistente al agua con SPF 50+, licra anti-UV o un traje de neopreno tipo *shorty* para proteger el torso de las rozaduras y las quemaduras solares.
+### Avanzados/Expertos (nivel 5+)
 
-**Tabla de surf:** Los principiantes optarán por una tabla de espuma de 8'6" a 9'2", más estable y segura. Los surfistas experimentados podrán elegir según su preferencia entre un *shortboard* (6'0" a 6'8") para el rendimiento o un *funboard* (7'0" a 8'0") para la versatilidad.
+Los *riders* experimentados se dirigirán hacia puntos más técnicos como La Pointe des Châteaux o ciertas secciones de la costa norte de Grande-Terre, donde los *reef breaks* pueden ofrecer olas tubulares espectaculares durante las buenas marejadas.
 
-**Accesorios:** Leash (¡imprescindible!), cera tropical adaptada a aguas cálidas y, opcionalmente, escarpines si vas a surfear en spots con coral.
+## Equipo necesario para tu sesión de surf
 
-**Seguridad:** Se recomienda llevar un silbato de emergencia y conocer las corrientes locales, especialmente en los spots más expuestos.
+### La ventaja tropical
 
-## Dónde y cómo practicar el surf en Guadalupe
+¡Surfea en *boardshorts* o bañador! La temperatura del agua oscila entre los 26 y 28 °C, haciendo que el neopreno sea innecesario. ¡Un verdadero lujo comparado con las aguas europeas!
 
-**Grande-Terre:** La costa este de Grande-Terre concentra la mayoría de los spots. Le Moule ofrece varios *breaks* accesibles, mientras que Saint-François presenta condiciones más técnicas con el spot de Raisins Clairs.
+### Equipo indispensable:
 
-**Basse-Terre:** La costa de sotavento revela spots más salvajes como Cluny en Sainte-Rose, accesible tras una breve caminata por la selva tropical. ¡La experiencia es mágica!
+- **Tabla de surf:** Adaptada a tu nivel ( *longboard* para empezar, *shortboard* para avanzados)
 
-**Acceso:** La mayoría de los spots son accesibles en coche con aparcamiento gratuito. Algunos, como Cluny, requieren una pequeña caminata de 15 minutos, pero el esfuerzo merece la pena.
+- **Leash:** Obligatorio para tu seguridad
 
-**Condiciones óptimas:** Consulta siempre el pronóstico de marejada y viento. Los alisios del noreste, que predominan gran parte del año, crean condiciones *offshore* perfectas en los spots de la costa sur.
+- **Wax:** Cera tropical para una adherencia óptima
 
-## Centros y escuelas recomendados para tus sesiones de surf
+- **Protección solar:** Crema solar resistente al agua SPF 50+, lycra con protección UV o *rashguard*
 
-**Gwada Surf School** (Le Gosier): Escuela de renombre dirigida por instructores titulados. Clases particulares y grupales, alquiler de material de alta gama. Perfecta para empezar en excelentes condiciones.
+- **Gorra o sombrero:** Para los descansos en la playa
 
-**Ucpa Guadeloupe** (Le Moule): Stage intensivos de 5 días, enfoque progresivo y supervisión profesional. Ideal para progresar rápidamente.
+- **Escarpines de neopreno:** Recomendados en los puntos de arrecife
 
-**Swell Surf School** (Sainte-Anne): Ambiente relajado, clases adaptadas a todos los niveles. Alquiler de tablas y trajes incluidos.
+### Equipo opcional:
 
-**Wind Surf Guadeloupe** (Saint-François): Especialista en multideporte, ofrece surf, kitesurf y windsurf. Material reciente y asesoramiento personalizado.
+- Cámara impermeable para inmortalizar tus sesiones
 
-**Local Surf Shop** (Le Moule): Dirigida por antiguos profesionales locales, excelente para consejos sobre spots y alquileres de larga duración.
+- Bolsa estanca para proteger tus pertenencias
 
-## Tarifas indicativas para surfear en Guadalupe
+- Sombrilla o tienda de playa
 
-**Clases de surf:**
+## Dónde y cómo surfear en Guadalupe
 
-- Clase particular: 60-80 € (2h, material incluido)
+### Los puntos imprescindibles
 
-- Clase grupal: 35-45 € (2h, máximo 6 personas)
+**Le Moule - Playa de Clugny:** El punto perfecto para empezar, con olas regulares y un fondo de arena seguro. El ambiente local es particularmente cálido y acogedor.
 
-- Stage de 5 días: 180-250 € según la temporada
+**Port-Louis:** Un punto versátil que funciona con diferentes tamaños de marejada. Ideal para niveles intermedios con múltiples picos a su disposición.
 
-**Alquiler de material:**
+**Anse Bertrand:** Un magnífico entorno salvaje con olas accesibles para principiantes. El punto también ofrece hermosas secciones para progresar.
 
-- Tabla + traje: 25-30 €/día
+**La Pointe des Châteaux:** Para los surfistas avanzados, este punto emblemático ofrece olas potentes en un decorado grandioso.
 
-- Tarifa semanal: 120-150 €
+**Le Helleux:** Punto técnico reservado para *riders* experimentados, con olas huecas sobre arrecife de coral.
 
-- Tabla sola: 20 €/día
+### Condiciones óptimas
 
-**Paquetes todo incluido:** Algunas escuelas ofrecen fórmulas "clase + alojamiento + transporte" a partir de 450 € por semana, una excelente opción para una estancia de surf completa.
+Las mejores condiciones se encuentran generalmente temprano por la mañana (6h-10h) y a finales de la tarde (15h-18h), cuando los vientos alisios están más calmos. Consulta siempre el pronóstico de marejada y viento antes de tu sesión.
 
-## La mejor época para surfear en Guadalupe
+## Proveedores recomendados
 
-**Temporada alta de surf (noviembre a abril):** Los alisios soplan regularmente, creando condiciones *offshore* perfectas. Las marejadas invernales del Atlántico Norte traen las mejores olas del año (1,5 a 3 metros). ¡Es la época ideal para los surfistas experimentados!
+### Escuelas de Surf
 
-**Entresajones (mayo-junio y septiembre-octubre):** Condiciones más tranquilas, perfectas para el aprendizaje. Menos gente en el agua y tarifas ventajosas. ¡La temperatura del agua es inmejorable!
+**Gwada Surf School (Le Moule):** Escuela de renombre dirigida por monitores locales apasionados. Clases para todos los niveles en un ambiente convivial. Se proporciona equipo de calidad.
 
-**Verano austral (julio-agosto):** Período más plano pero ideal para principiantes. Atención a los riesgos ciclónicos que pueden generar marejadas muy grandes (reservadas para expertos).
+**Antilles Surf School (Port-Louis):** Especializada en iniciación y perfeccionamiento, esta escuela ofrece fórmulas adaptadas a familias y grupos de amigos.
 
-**Consejo de experto:** Las mareas tienen una influencia limitada en Guadalupe, pero prioriza los coeficientes medios (40-70) para condiciones óptimas. Las mañanas suelen ofrecer el mejor equilibrio entre marejada y viento.
+**UCPAntilles (Saint-François):** Centro náutico que ofrece stages de surf intensivos con alojamiento en el lugar. Perfecto para una estancia de surf completa.
 
-¡Guadalupe te espera con sus olas perfectas y su sol eterno! Ya sea que vengas para dar tus primeros pasos sobre una tabla o para medirte con los tubos de La Chapelle, la Isla Mariposa te garantiza recuerdos memorables y una progresión asegurada. Entonces, ¿estás listo para vivir la aventura del surf en las Antillas?
+### Alquiler de equipo
+
+**Tropical Surf Shop (Gosier):** Amplia gama de tablas y accesorios en alquiler. Asesoramiento personalizado para elegir el equipo adecuado.
+
+**Wind and Surf Connection (Saint-François):** Alquiler y venta de equipo de alta gama. Servicio de reparación en el lugar.
+
+### Guías de surf locales
+
+**Guadeloupe Surf Guide:** Guías locales expertos que te llevarán a los mejores puntos según las condiciones. ¡Perfecto para descubrir calas secretas!
+
+## Tarifas indicativas
+
+### Clases de surf:
+
+- Clase de descubrimiento (2h): 45-55€
+
+- Clase particular (1h30): 70-90€
+
+- Stage de 5 días (10h): 180-220€
+
+- Clase privada con guía local: 100-120€
+
+### Alquiler de equipo:
+
+- Tabla + leash (jornada): 25-35€
+
+- Tabla + leash (semana): 120-150€
+
+- Traje *shorty*: 10€/día
+
+- Pack completo principiante: 40€/día
+
+### Paquetes todo incluido:
+
+- Stage de surf + alojamiento (7 días): 590-790€
+
+- Viaje de surf guiado (jornada): 80-120€
+
+## Mejor época para surfear en Guadalupe
+
+### Temporada alta (Diciembre a Abril)
+
+¡La época ideal! Las marejadas del Atlántico Norte son más frecuentes y potentes. Temperaturas perfectas (24-28 °C), pocas precipitaciones. Atención: es temporada turística, reserva con antelación.
+
+### Temporada intermedia (Mayo-Junio y Noviembre)
+
+Un excelente equilibrio con condiciones aún favorables, menos ভিda y tarifas más ventajosas. Las olas se mantienen regulares.
+
+### Temporada de lluvias (Julio a Octubre)
+
+Periodo a evitar para los principiantes debido a la temporada de ciclones. Sin embargo, los surfistas experimentados pueden disfrutar de marejadas excepcionales generadas por los sistemas tropicales (¡con precaución!).
+
+### Condiciones diarias óptimas
+
+Las mejores sesiones suelen producirse durante las mareas crecientes, con vientos flojos por la mañana y a finales de la tarde. Consulta los pronósticos en Windguru o Magic Seaweed antes de tu sesión.
+
+¡El surf en Guadalupe te espera! Ya sea que desees aprender en las suaves olas de Clugny o desafiar los tubos de La Pointe des Châteaux, la isla mariposa te reserva sesiones inolvidables en un entorno paradisíaco. Entonces, ¿estás listo para vivir la
