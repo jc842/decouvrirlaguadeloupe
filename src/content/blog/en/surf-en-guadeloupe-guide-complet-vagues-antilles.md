@@ -1,6 +1,6 @@
 ---
-title: "Surf en Guadeloupe : Le Guide Ultime pour Dompter les Vagues des Antilles"
-description: "Plongez au cœur des spots de surf en Guadeloupe. Du débutant à l'expert, découvrez nos conseils pour dompter les vagues des Antilles en toute liberté."
+title: "Surfer en Guadeloupe : Le Guide Ultime pour Dompter les Vagues des Antilles"
+description: "Préparez votre session de surf en Guadeloupe. Spots légendaires, conseils d'initiés, écoles et meilleures périodes pour dompter les vagues des Antilles."
 pubDate: "2026-06-07"
 category: "analyses"
 lang: "en"
@@ -8,10 +8,10 @@ heroImage: "/images/surf-en-guadeloupe-guide-complet-vagues-antilles.webp"
 tags:
   - "Surf"
   - "Guadeloupe"
-  - "Antilles"
-  - "Activités nautiques"
   - "Basse-Terre"
   - "Grande-Terre"
+  - "Vagues"
+  - "Antilles"
 draft: false
 ---
 
@@ -19,7 +19,7 @@ Imaginez-vous glissant sur une vague cristalline, le soleil tropical caressant v
 
 ## Le Surf en Guadeloupe : Une Activité Incontournable
 
-La Guadeloupe, surnommée l'île papillon, est un véritable terrain de jeu pour les amateurs de glisse. Ses côtes offrent une diversité remarquable de spots de surf, depuis les vagues douces parfaites pour l'apprentissage jusqu'aux barrels puissants qui défient les surfeurs les plus expérimentés. L'île bénéficie d'une exposition privilégiée aux houles atlantiques, garantissant des vagues régulières pratiquement toute l'année.
+La Guadeloupe, surnommée l'île papillon, est un véritable terrain de jeu pour les amateurs de glisse. Ses côtes offrent une diversité remarquable de spots de surf, depuis les vagues douces parfaites pour l'apprentissage jusqu'aux *barrels* puissants qui défient les surfeurs les plus expérimentés. L'île bénéficie d'une exposition privilégiée aux houles atlantiques, garantissant des vagues régulières pratiquement toute l'année.
 
 Les spots emblématiques comme La Chapelle à Port-Louis, Le Helleux au Moule ou encore Basse-Mahault attirent des surfeurs du monde entier. La température de l'eau, oscillant entre 26 et 29°C selon la saison, permet de surfer en combinaison légère ou même en maillot de bain, un luxe que peu de destinations peuvent offrir !
 
@@ -27,7 +27,7 @@ Les spots emblématiques comme La Chapelle à Port-Louis, Le Helleux au Moule ou
 
 **Débutants :** Excellente nouvelle ! La Guadeloupe accueille parfaitement les novices. Les spots de Bois Jolan à Sainte-Anne ou de Raisins Clairs à Saint-François proposent des vagues douces et progressives, idéales pour vos premiers pas sur la planche. Les fonds sablonneux et l'eau chaude créent un environnement rassurant pour apprendre.
 
-**Intermédiaires :** Direction le spot du Souffleur au Port-Louis ou celui de Petit-Havre au Gosier. Ces vagues plus consistantes vous permettront de perfectionner votre technique et d'acquérir de la vitesse en toute sécurité.
+**Intermédiaires :** Direction le spot du Souffleur à Port-Louis ou celui de Petit-Havre au Gosier. Ces vagues plus consistantes vous permettront de perfectionner votre technique et d'acquérir de la vitesse en toute sécurité.
 
 **Confirmés :** Les surfeurs expérimentés trouveront leur bonheur sur les spots de renommée internationale comme La Chapelle, véritable mecque du surf guadeloupéen, ou encore le mythique spot de Cluny à Sainte-Rose, où les vagues peuvent atteindre 3 à 4 mètres lors des grosses houles hivernales.
 
@@ -35,29 +35,29 @@ Les spots emblématiques comme La Chapelle à Port-Louis, Le Helleux au Moule ou
 
 La beauté du surf en Guadeloupe réside aussi dans sa simplicité ! Voici ce qu'il vous faut :
 
-**Protection solaire :** Crème solaire waterproof SPF 50+, lycra anti-UV ou combinaison shorty pour protéger le torse des frottements et des coups de soleil.
+**Protection solaire :** Crème solaire waterproof SPF 50+, lycra anti-UV ou combinaison *shorty* pour protéger le torse des frottements et des coups de soleil.
 
-**Planche de surf :** Les débutants opteront pour une planche mousse de 8'6" à 9'2", plus stable et sécurisante. Les surfeurs confirmés pourront choisir selon leur préférence entre shortboard (6'0" à 6'8") pour la performance ou funboard (7'0" à 8'0") pour la polyvalence.
+**Planche de surf :** Les débutants opteront pour une planche en mousse de 8'6" à 9'2", plus stable et sécurisante. Les surfeurs confirmés pourront choisir selon leur préférence entre *shortboard* (6'0" à 6'8") pour la performance ou *funboard* (7'0" à 8'0") pour la polyvalence.
 
-**Accessoires :** Leash (indispensable !), wax tropical adaptée aux eaux chaudes, et éventuellement des chaussons si vous surfez sur des spots coralliens.
+**Accessoires :** Leash (indispensable !), *wax* tropicale adaptée aux eaux chaudes, et éventuellement des chaussons si vous surfez sur des spots coralliens.
 
 **Sécurité :** Sifflet de détresse et connaissance des courants locaux sont recommandés, surtout sur les spots exposés.
 
 ## Où et Comment Pratiquer le Surf en Guadeloupe
 
-**Grande-Terre :** La côte est de Grande-Terre concentre la majorité des spots. Le Moule offre plusieurs breaks accessibles, tandis que Saint-François propose des conditions plus techniques avec le spot des Raisins Clairs.
+**Grande-Terre :** La côte est de Grande-Terre concentre la majorité des spots. Le Moule offre plusieurs *breaks* accessibles, tandis que Saint-François propose des conditions plus techniques avec le spot des Raisins Clairs.
 
 **Basse-Terre :** La côte sous le vent révèle des spots plus sauvages comme Cluny à Sainte-Rose, accessible après une courte marche dans la forêt tropicale. L'expérience est magique !
 
 **Accès :** La plupart des spots sont accessibles en voiture avec parking gratuit. Certains comme Cluny nécessitent une petite randonnée de 15 minutes, mais le jeu en vaut la chandelle.
 
-**Conditions optimales :** Consultez toujours les prévisions de houle et de vent. Les alizés de nord-est, dominant une grande partie de l'année, créent des conditions offshore parfaites sur les spots de la côte sud.
+**Conditions optimales :** Consultez toujours les prévisions de houle et de vent. Les alizés de nord-est, dominant une grande partie de l'année, créent des conditions *offshore* parfaites sur les spots de la côte sud.
 
 ## Prestataires Recommandés pour Vos Sessions Surf
 
 **Gwada Surf School** (Le Gosier) : École réputée dirigée par des moniteurs diplômés. Cours particuliers et collectifs, location de matériel haut de gamme. Parfait pour débuter dans d'excellentes conditions.
 
-**Ucpa Guadeloupe** (Le Moule) : Stage intensifs de 5 jours, approche progressive et encadrement professionnel. Idéal pour progresser rapidement.
+**UCPA Guadeloupe** (Le Moule) : Stages intensifs de 5 jours, approche progressive et encadrement professionnel. Idéal pour progresser rapidement.
 
 **Swell Surf School** (Sainte-Anne) : Ambiance décontractée, cours adaptés à tous niveaux. Location de planches et combinaisons incluses.
 
@@ -87,7 +87,7 @@ La beauté du surf en Guadeloupe réside aussi dans sa simplicité ! Voici ce qu
 
 ## Meilleure Période pour Surfer en Guadeloupe
 
-**Haute saison surf (novembre à avril) :** Les alizés soufflent régulièrement, créant des conditions offshore parfaites. Les houles hivernales de l'Atlantique Nord apportent les plus belles vagues de l'année (1,5 à 3 mètres). C'est la période idéale pour les surfeurs confirmés !
+**Haute saison surf (novembre à avril) :** Les alizés soufflent régulièrement, créant des conditions *offshore* parfaites. Les houles hivernales de l'Atlantique Nord apportent les plus belles vagues de l'année (1,5 à 3 mètres). C'est la période idéale pour les surfeurs confirmés !
 
 **Intersaison (mai-juin et septembre-octobre) :** Conditions plus calmes, parfaites pour l'apprentissage. Moins de monde à l'eau, tarifs avantageux. La température de l'eau est au top !
 
@@ -95,4 +95,4 @@ La beauté du surf en Guadeloupe réside aussi dans sa simplicité ! Voici ce qu
 
 **Conseil d'expert :** Les marées ont une influence limitée en Guadeloupe, mais privilégiez les coefficients moyens (40-70) pour des conditions optimales. Les matinées offrent souvent le meilleur compromis entre houle et vent.
 
-La Guadeloupe vous attend avec ses vagues parfaites et son soleil éternel ! Que vous veniez pour vos premiers pas sur une planche ou pour vous mesurer aux barrels de La Chapelle, l'île papillon vous garantit des souvenirs mémorables et une progression assurée. Alors, prêt à vivre l'aventure surf aux Antilles ?
+La Guadeloupe vous attend avec ses vagues parfaites et son soleil éternel ! Que vous veniez pour vos premiers pas sur une planche ou pour vous mesurer aux *barrels* de La Chapelle, l'île papillon vous garantit des souvenirs mémorables et une progression assurée. Alors, prêt à vivre l'aventure surf aux Antilles ?
